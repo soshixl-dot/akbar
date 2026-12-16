@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.6
+sounddevice>=0.4
+numpy>=1.24
+# optional: dictation mode (type into the focused app)
+# pynput>=1.7

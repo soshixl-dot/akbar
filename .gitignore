@@ -1,0 +1,6 @@
+.build/
+engine/
+dist/
+build/
+*.spec
+__pycache__/
